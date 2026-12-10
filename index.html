@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0B1526" />
+<meta name="color-scheme" content="light" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<link rel="icon" href="data:," />
+<title>OANDA HUB — Verify, Review, Fund Prototype</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-dev="desktop">
+<header class="toolbar" aria-label="Prototype controls">
+  <div class="toolbar-in">
+    <span class="tb-brand"><span class="tb-dot pulse" aria-hidden="true"></span>Prototype</span>
+    <div class="seg" role="group" aria-label="Preview mode — Auto follows your device">
+      <button type="button" data-act="set-mode" data-mode="auto" aria-pressed="true"><span class="auto-dot" aria-hidden="true"></span>Auto</button>
+      <button type="button" data-act="set-mode" data-mode="desktop" aria-pressed="false">Desktop</button>
+      <button type="button" data-act="set-mode" data-mode="mobile" aria-pressed="false">Mobile</button>
+    </div>
+    <label class="switch"><input type="checkbox" id="failSim" /><span class="sw-track" aria-hidden="true"></span>Failed scans</label>
+    <label class="switch"><input type="checkbox" id="realCam" /><span class="sw-track" aria-hidden="true"></span>Real camera</label>
+    <div class="detect">
+      <span class="detect-badge" id="detectBadge">Detecting device…</span>
+      <span class="crumb" id="crumb">12 · Action required</span>
+      <button type="button" class="restart" data-act="restart">&#8635; Restart</button>
+    </div>
+  </div>
+</header>
+
+<main id="stage"></main>
+<input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.pdf" hidden />
+
+
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>
