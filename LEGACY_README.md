@@ -1,2 +1,0 @@
-# pal
-show &amp; tell
